@@ -4,6 +4,11 @@ Traducteur de phonie radioamateur développé par **F4LPS**, pour **Windows et L
 
 Ce dépôt ne contient que les installateurs (page [Releases](../../releases)) : le code n'est pas publié.
 
+## En option
+
+- **Texte sans attendre la pause** : pour un OM qui parle longtemps sans s'arrêter, le texte arrive toutes les 5 à 10 secondes.
+- **Sous-titres** : la traduction ligne par ligne dans une fenêtre à part, toujours au-dessus, avec transparence et taille du texte réglables.
+
 ## Installation
 
 | Système | Fichier à télécharger dans [Releases](../../releases) |
