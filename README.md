@@ -7,7 +7,7 @@ Ce dépôt ne contient que les installateurs (page [Releases](../../releases)) :
 ## En option
 
 - **Texte sans attendre la pause** : pour un OM qui parle longtemps sans s'arrêter, le texte arrive toutes les 5 à 10 secondes.
-- **Sous-titres** : la traduction ligne par ligne dans une fenêtre à part, toujours au-dessus, avec transparence, taille et couleur du texte réglables.
+- **Sous-titres** : la traduction ligne par ligne dans une fenêtre à part, toujours au-dessus, avec transparence du fond, taille du texte, couleur du texte et du fond réglables.
 
 ## Installation
 
